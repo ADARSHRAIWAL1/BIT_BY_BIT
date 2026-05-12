@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bitty Bit Club — VIT Bhopal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-prefix">$ initializing</span>
+      <span class="loader-name">BITTY<span class="accent">BIT</span></span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <span class="loader-status" id="loader-status">Booting systems...</span>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>BITTY<span class="accent">BIT</span><span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#domains">Domains</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#join" class="nav-cta">Join Club <span>↗</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-close" id="mobile-close">✕</button>
+    <ul>
+      <li><a href="#home" class="mob-link">Home</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#domains" class="mob-link">Domains</a></li>
+      <li><a href="#events" class="mob-link">Events</a></li>
+      <li><a href="#team" class="mob-link">Team</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+      <li><a href="#join" class="mob-link cta-mob">Join Club ↗</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <canvas id="matrix-canvas"></canvas>
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot-pulse"></span>
+        VIT Bhopal · Tech Community · Est. 2020
+      </div>
+      <h1 class="hero-title">
+        <span class="line1">Think.</span>
+        <span class="line2">Build.</span>
+        <span class="line3 accent-glow">Ship.</span>
+      </h1>
+      <p class="hero-sub">
+        Bitty Bit Club is VIT Bhopal's most electrifying tech community — where developers, designers, and dreamers collide to create things that matter.
+      </p>
+      <div class="hero-actions">
+        <a href="#join" class="btn-primary">⚡ Join the Club</a>
+        <a href="#events" class="btn-ghost">Explore Events →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="500">0</span><span class="stat-plus">+</span><span class="stat-label">Members</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="24">0</span><span class="stat-label">Hackathons</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="80">0</span><span class="stat-plus">+</span><span class="stat-label">Workshops</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-label">Domains</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">scroll <span class="scroll-arrow">↓</span></div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>BitHack 2025 — Registrations Open</span>
+      <span class="sep">◆</span>
+      <span>500+ Active Members</span>
+      <span class="sep">◆</span>
+      <span>Full-Stack Bootcamp — Session 3 Live</span>
+      <span class="sep">◆</span>
+      <span>Design Jam 3.0 — Teams Forming Now</span>
+      <span class="sep">◆</span>
+      <span>₹1.5L in Prizes · May 25–26</span>
+      <span class="sep">◆</span>
+      <span>BitHack 2025 — Registrations Open</span>
+      <span class="sep">◆</span>
+      <span>500+ Active Members</span>
+      <span class="sep">◆</span>
+      <span>Full-Stack Bootcamp — Session 3 Live</span>
+      <span class="sep">◆</span>
+      <span>Design Jam 3.0 — Teams Forming Now</span>
+      <span class="sep">◆</span>
+      <span>₹1.5L in Prizes · May 25–26</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-eyebrow">// about us</div>
+          <h2 class="section-title">More Than<br/>a Club.<br/><span class="accent">A Movement.</span></h2>
+          <p class="about-desc">Bitty Bit Club was born in 2020 from a single shared laptop and the unbreakable belief that students at VIT Bhopal deserved more — more access, more collaboration, more chances to build real things. No gatekeeping. No politics. Just builders helping builders.</p>
+          <p class="about-desc">From web apps and AI tools to hardware hacks and design systems — if you can imagine it, we'll help you build it. Our community spans every domain, every branch, and every year of study.</p>
+          <div class="about-tags">
+            <span>Open to All</span>
+            <span>Community First</span>
+            <span>Build Fast</span>
+            <span>Fail Forward</span>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2020</span>
+                <h4>The Spark</h4>
+                <p>5 students. 1 laptop. An idea that VIT Bhopal needed a real builder community.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2021</span>
+                <h4>First Events</h4>
+                <p>CodeSprint drew 80 participants. BitHack 1.0 launched our flagship hackathon series.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2022</span>
+                <h4>100 Members</h4>
+                <p>Crossed our first big milestone. Expanded to 5 domains serving every type of builder.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2023</span>
+                <h4>National Stage</h4>
+                <p>Recognized as one of MP's top college tech clubs. First national-scale hackathon.</p>
+              </div>
+            </div>
+            <div class="tl-item active">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2024–Now</span>
+                <h4>500+ & Rising</h4>
+                <p>24 events, 80+ workshops, and a community that keeps pushing limits.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOMAINS -->
+  <section id="domains" class="domains section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// find your path</div>
+        <h2 class="section-title">Pick Your <span class="accent">Domain.</span></h2>
+        <p class="section-sub">Every passion has a place here. Five specialized tracks, one community.</p>
+      </div>
+      <div class="domains-grid">
+        <div class="domain-card" data-domain="tech">
+          <div class="domain-icon">💻</div>
+          <h3>Tech</h3>
+          <p>Web dev, ML, cloud, backend engineering, and everything in between.</p>
+          <div class="domain-tags"><span>Dev</span><span>AI/ML</span><span>Cloud</span></div>
+          <div class="domain-arrow">→</div>
+        </div>
+        <div class="domain-card" data-domain="design">
+          <div class="domain-icon">🎨</div>
+          <h3>Design</h3>
+          <p>UI/UX, brand identity, motion graphics, and product design systems.</p>
+          <div class="domain-tags"><span>UI</span><span>UX</span><span>Brand</span></div>
+          <div class="domain-arrow">→</div>
+        </div>
+        <div class="domain-card" data-domain="pr">
+          <div class="domain-icon">📢</div>
+          <h3>PR & Outreach</h3>
+          <p>Partnerships, sponsorships, community relations, and growth strategy.</p>
+          <div class="domain-tags"><span>PR</span><span>Growth</span><span>Comms</span></div>
+          <div class="domain-arrow">→</div>
+        </div>
+        <div class="domain-card" data-domain="content">
+          <div class="domain-icon">✍️</div>
+          <h3>Content</h3>
+          <p>Blogs, social media strategy, technical documentation, and storytelling.</p>
+          <div class="domain-tags"><span>Writing</span><span>Media</span><span>Social</span></div>
+          <div class="domain-arrow">→</div>
+        </div>
+        <div class="domain-card wide" data-domain="events">
+          <div class="domain-icon">📋</div>
+          <h3>Event Management</h3>
+          <p>Planning, logistics, and execution — the backbone of every successful club event from hackathons to workshops.</p>
+          <div class="domain-tags"><span>Events</span><span>Operations</span><span>Logistics</span></div>
+          <div class="domain-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="events section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// upcoming</div>
+        <h2 class="section-title">What's <span class="accent">Happening.</span></h2>
+      </div>
+      <div class="events-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="hackathon">Hackathon</button>
+        <button class="filter-btn" data-filter="workshop">Workshop</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+      </div>
+      <div class="events-list" id="events-list">
+        <div class="event-row" data-type="hackathon">
+          <div class="event-date"><span class="e-day">25</span><span class="e-month">MAY</span></div>
+          <div class="event-badge hackathon">Hackathon</div>
+          <div class="event-info">
+            <h3>BitHack 2025</h3>
+            <p>36-hour national hackathon · 500+ participants · ₹1.5L prize pool</p>
+            <span class="event-loc">📍 VIT Bhopal</span>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">36hr</span>
+            <span class="event-tag">National</span>
+          </div>
+          <a href="#join" class="event-cta">Register ↗</a>
+        </div>
+        <div class="event-row" data-type="design">
+          <div class="event-date"><span class="e-day">08</span><span class="e-month">JUN</span></div>
+          <div class="event-badge design">Design</div>
+          <div class="event-info">
+            <h3>Design Jam 3.0</h3>
+            <p>6-hour collaborative UI/UX sprint · Teams of 2–3 · 60 seats</p>
+            <span class="event-loc">📍 Innovation Lab</span>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">6hr</span>
+            <span class="event-tag">Sprint</span>
+          </div>
+          <a href="#join" class="event-cta">Register ↗</a>
+        </div>
+        <div class="event-row" data-type="workshop">
+          <div class="event-date"><span class="e-day">15</span><span class="e-month">JUN</span></div>
+          <div class="event-badge workshop">Workshop</div>
+          <div class="event-info">
+            <h3>ML Foundations Bootcamp</h3>
+            <p>2-day intensive from linear regression to deep neural networks · 80 seats</p>
+            <span class="event-loc">📍 CR-401</span>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">2-day</span>
+            <span class="event-tag">ML/AI</span>
+          </div>
+          <a href="#join" class="event-cta">Register ↗</a>
+        </div>
+        <div class="event-row" data-type="workshop">
+          <div class="event-date"><span class="e-day">22</span><span class="e-month">JUN</span></div>
+          <div class="event-badge workshop">Workshop</div>
+          <div class="event-info">
+            <h3>Full-Stack Bootcamp S2</h3>
+            <p>Next.js, Supabase, Tailwind — build and deploy a full-stack app in one day</p>
+            <span class="event-loc">📍 CR-302</span>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">1-day</span>
+            <span class="event-tag">Web Dev</span>
+          </div>
+          <a href="#join" class="event-cta">Register ↗</a>
+        </div>
+        <div class="event-row" data-type="hackathon">
+          <div class="event-date"><span class="e-day">05</span><span class="e-month">JUL</span></div>
+          <div class="event-badge hackathon">Hackathon</div>
+          <div class="event-info">
+            <h3>IntraHack — Summer Edition</h3>
+            <p>Internal 24-hour hackathon for club members · Great for newcomers</p>
+            <span class="event-loc">📍 Tech Park</span>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">24hr</span>
+            <span class="event-tag">Internal</span>
+          </div>
+          <a href="#join" class="event-cta">Register ↗</a>
+        </div>
+        <div class="event-row" data-type="workshop">
+          <div class="event-date"><span class="e-day">12</span><span class="e-month">JUL</span></div>
+          <div class="event-badge workshop">Workshop</div>
+          <div class="event-info">
+            <h3>Intro to Ethical Hacking</h3>
+            <p>Fundamentals of cybersecurity, CTF competitions, and ethical hacking methodologies</p>
+            <span class="event-loc">📍 Lab 5</span>
+          </div>
+          <div class="event-meta">
+            <span class="event-tag">Security</span>
+            <span class="event-tag">CTF</span>
+          </div>
+          <a href="#join" class="event-cta">Register ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HACKATHON SPOTLIGHT -->
+  <section class="hack-spotlight section">
+    <div class="container">
+      <div class="hack-inner">
+        <div class="hack-left">
+          <div class="hack-label">🔥 FLAGSHIP EVENT</div>
+          <h2>BitHack <span class="accent">2025</span></h2>
+          <p>VIT Bhopal's biggest hackathon is back. 36 hours to turn your wildest ideas into working prototypes. 500+ hackers. Real mentors. Real prizes.</p>
+          <div class="hack-details">
+            <div class="hack-detail"><span>📅</span><span>May 25–26, 2025</span></div>
+            <div class="hack-detail"><span>📍</span><span>VIT Bhopal Campus</span></div>
+            <div class="hack-detail"><span>👥</span><span>500+ Participants</span></div>
+            <div class="hack-detail"><span>💰</span><span>₹1.5L Prize Pool</span></div>
+          </div>
+          <div class="hack-actions">
+            <a href="#join" class="btn-primary">Register Now ↗</a>
+            <a href="#" class="btn-ghost">View Brochure</a>
+          </div>
+        </div>
+        <div class="hack-right">
+          <div class="countdown-box">
+            <div class="countdown-label">Registration closes in</div>
+            <div class="countdown-timer" id="countdown">
+              <div class="cd-unit"><span id="cd-days">12</span><label>DAYS</label></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-unit"><span id="cd-hrs">08</span><label>HRS</label></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-unit"><span id="cd-mins">34</span><label>MIN</label></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-unit"><span id="cd-secs">22</span><label>SEC</label></div>
+            </div>
+          </div>
+          <div class="past-hacks">
+            <div class="ph-title">Past Editions</div>
+            <div class="ph-item"><span class="ph-year">BitHack 2024</span><span>240 participants · ₹1L</span></div>
+            <div class="ph-item"><span class="ph-year">BitHack 2023</span><span>180 participants · ₹75K</span></div>
+            <div class="ph-item"><span class="ph-year">BitHack 2022</span><span>120 participants · ₹50K</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="team section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// the people</div>
+        <h2 class="section-title">Meet the <span class="accent">Team.</span></h2>
+        <p class="section-sub">Students, builders, and dreamers who make this community great.</p>
+      </div>
+      <div class="team-tabs">
+        <button class="team-tab active" data-tab="core">Core Team</button>
+        <button class="team-tab" data-tab="leads">Domain Leads</button>
+      </div>
+      <div class="team-grid" id="team-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="join section">
+    <div class="container">
+      <div class="join-inner">
+        <div class="join-left">
+          <div class="section-eyebrow">// apply now</div>
+          <h2 class="section-title">Ready to <span class="accent">Build?</span></h2>
+          <p>Whether you code, design, write, or organize — there's a domain for you. Applications are reviewed every week.</p>
+          <div class="join-perks">
+            <div class="perk">✅ Access to all workshops & events</div>
+            <div class="perk">✅ Exclusive hackathon prep sessions</div>
+            <div class="perk">✅ Mentorship from seniors</div>
+            <div class="perk">✅ Club swag & goodies</div>
+            <div class="perk">✅ Community Discord access</div>
+          </div>
+        </div>
+        <div class="join-right">
+          <form class="join-form" id="join-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name *</label>
+                <input type="text" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label>Reg. Number *</label>
+                <input type="text" placeholder="e.g. 23BCE0001" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Branch *</label>
+                <select required>
+                  <option value="">Select branch</option>
+                  <option>CSE</option>
+                  <option>CSE (AI/ML)</option>
+                  <option>CSE (IoT)</option>
+                  <option>ECE</option>
+                  <option>EEE</option>
+                  <option>ME</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Year *</label>
+                <select required>
+                  <option value="">Select year</option>
+                  <option>1st Year</option>
+                  <option>2nd Year</option>
+                  <option>3rd Year</option>
+                  <option>4th Year</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label>Preferred Domain *</label>
+              <select required>
+                <option value="">Select domain</option>
+                <option>Tech (Dev/AI/Cloud)</option>
+                <option>Design (UI/UX)</option>
+                <option>PR & Outreach</option>
+                <option>Content Writing</option>
+                <option>Event Management</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Skills & Interests</label>
+              <textarea placeholder="Tell us what you're into..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">Submit Application ⚡</button>
+          </form>
+          <div class="form-success" id="form-success" style="display:none;">
+            <div class="success-icon">✅</div>
+            <h3>Application Received!</h3>
+            <p>We'll review and get back to you within a week. Welcome to the community!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">// get in touch</div>
+        <h2 class="section-title">Let's <span class="accent">Connect.</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="cc-icon">📧</span>
+          <h4>Email</h4>
+          <p>bittybit@vitbhopal.ac.in</p>
+        </div>
+        <div class="contact-card">
+          <span class="cc-icon">📍</span>
+          <h4>Location</h4>
+          <p>Innovation Centre, VIT Bhopal, Kothri Kalan, MP</p>
+        </div>
+        <div class="contact-card">
+          <span class="cc-icon">🕐</span>
+          <h4>Club Hours</h4>
+          <p>Mon–Fri · 5 PM – 9 PM<br/>Weekends: Event-based</p>
+        </div>
+        <div class="contact-card">
+          <span class="cc-icon">💬</span>
+          <h4>Social</h4>
+          <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Discord</a>
+            <a href="#">Instagram</a>
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">[BITTY<span class="accent">BIT</span>]</div>
+          <p>VIT Bhopal's premier tech community — where students build, learn, and grow together.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#domains">Domains</a>
+          <a href="#events">Events</a>
+        </div>
+        <div class="footer-col">
+          <h5>Programs</h5>
+          <a href="#">Hackathons</a>
+          <a href="#">Workshops</a>
+          <a href="#">Design Jams</a>
+          <a href="#join">Join Club</a>
+        </div>
+        <div class="footer-col">
+          <h5>Connect</h5>
+          <a href="#">Discord</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Email Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Bitty Bit Club · VIT Bhopal</span>
+        <span>Built with ❤️ by the club</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
